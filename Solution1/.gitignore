@@ -1,0 +1,8 @@
+# Visual Studio files
+.vs/
+*.vsidx
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
